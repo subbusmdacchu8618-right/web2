@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student registration portal">
+  <title>CampusConnect | Student Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="CampusConnect home">
+      <span class="brand-mark">C</span>
+      <span>campus<span class="brand-light">connect</span></span>
+    </a>
+    <span class="top-note"><span class="status-dot"></span> Student admissions portal</span>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro">
+      <div class="eyebrow"><span></span> YOUR NEXT CHAPTER STARTS HERE</div>
+      <h1>Make your future<br><span>happen.</span></h1>
+      <p class="intro-copy">Take the first step towards your goals. Complete the student registration form and get started with your campus journey.</p>
+      <div class="intro-details">
+        <div class="detail-icon">✦</div>
+        <div><strong>One simple application</strong><small>Share your details in just a few minutes.</small></div>
+      </div>
+      <div class="decor decor-one"></div><div class="decor decor-two"></div>
+      <div class="side-label">LEARN · GROW · LEAD</div>
+    </section>
+
+    <section class="form-panel">
+      <div class="form-heading">
+        <div>
+          <div class="step-label">STUDENT APPLICATION <span>01 / 01</span></div>
+          <h2>Registration form</h2>
+          <p>Fields marked with <b>*</b> are required.</p>
+        </div>
+        <div class="form-symbol">✎</div>
+      </div>
+
+      <form id="registrationForm" novalidate>
+        <div class="section-title"><span>01</span> Personal information</div>
+        <div class="field-grid">
+          <label class="field">
+            <span>Full name <b>*</b></span>
+            <input type="text" name="fullName" placeholder="Enter your full name" autocomplete="name" required>
+            <small class="error"></small>
+          </label>
+          <label class="field">
+            <span>Date of birth <b>*</b></span>
+            <input type="date" name="dob" required>
+            <small class="error"></small>
+          </label>
+          <label class="field">
+            <span>Email address <b>*</b></span>
+            <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <small class="error"></small>
+          </label>
+          <label class="field">
+            <span>Phone number <b>*</b></span>
+            <input type="tel" name="phone" placeholder="10-digit mobile number" autocomplete="tel" inputmode="numeric" required>
+            <small class="error"></small>
+          </label>
+        </div>
+
+        <div class="section-title section-spaced"><span>02</span> Academic details</div>
+        <div class="field-grid">
+          <label class="field">
+            <span>Course / programme <b>*</b></span>
+            <select name="course" required>
+              <option value="">Select a course</option>
+              <option>Computer Science</option>
+              <option>Information Technology</option>
+              <option>Electronics & Communication</option>
+              <option>Mechanical Engineering</option>
+              <option>Business Administration</option>
+              <option>Commerce</option>
+              <option>Arts & Humanities</option>
+              <option>Other</option>
+            </select>
+            <small class="error"></small>
+          </label>
+          <label class="field">
+            <span>Year of study <b>*</b></span>
+            <select name="year" required>
+              <option value="">Select year</option>
+              <option>1st Year</option><option>2nd Year</option>
+              <option>3rd Year</option><option>4th Year</option>
+              <option>Postgraduate</option>
+            </select>
+            <small class="error"></small>
+          </label>
+          <label class="field full-field">
+            <span>Previous institution / school</span>
+            <input type="text" name="institution" placeholder="Enter your previous institution">
+          </label>
+        </div>
+
+        <div class="section-title section-spaced"><span>03</span> Additional information</div>
+        <div class="field-grid">
+          <label class="field full-field">
+            <span>Address <b>*</b></span>
+            <textarea name="address" rows="3" placeholder="Enter your current address" required></textarea>
+            <small class="error"></small>
+          </label>
+        </div>
+        <label class="consent">
+          <input type="checkbox" name="consent" required>
+          <span>I confirm that the information provided is accurate to the best of my knowledge. <b>*</b></span>
+        </label>
+        <p class="consent-error" id="consentError"></p>
+        <button class="submit-btn" type="submit">Submit registration <span>→</span></button>
+        <p class="privacy-note">This is a front-end demo. Your details are not sent to a server or stored.</p>
+      </form>
+
+      <div class="success-state" id="successState" hidden>
+        <div class="success-icon">✓</div>
+        <div class="step-label">FORM COMPLETED</div>
+        <h2>You're all set!</h2>
+        <p>Your registration form has been completed successfully in this demo.</p>
+        <div class="success-summary" id="successSummary"></div>
+        <button type="button" class="submit-btn" id="newEntry">Register another student <span>↻</span></button>
+        <p class="privacy-note">Demo only — no information has been submitted or saved.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>© 2026 CampusConnect</span><span>Built for your next big step.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
